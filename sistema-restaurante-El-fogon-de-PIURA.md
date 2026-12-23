@@ -4,6 +4,12 @@ Sistema de gestión para restaurantes con carta digital y pedidos en línea, con
 
 **Tecnologías:** Spring Boot 3.3 · Spring Security 6 · Thymeleaf · Bootstrap 5 · JPA/Hibernate · Flyway · MySQL · iText 7 (PDF)
 
+
+## 📸 Screenshots
+
+![Pantalla 1]()
+![Pantalla 2]()
+![Pantalla 3]()
 ---
 
 ## Requisitos
