@@ -31,12 +31,12 @@ Sitio web profesional para **NODO SAC**, laboratorio peruano de innovación espe
 ## 🌍 Información de la empresa
 
 - **Nombre:** NODO SAC / Nodo Lab & Studio
-- **Web:** https://nodolab.pe
+- **Web:** https://nodo-lab-studio.vercel.app/
 - **Email:** nodolabstudio.pe@gmail.com
 - **Teléfono:** +51 947 388 523
 - **Dirección:** Av. Santa Catalina 631, Lima, Perú
 - **Sedes:** Lima, Piura, Chiclayo
-- **Horario:** Lun – Sáb · 9:00 a.m. – 6:00 p.m.
+- **Horario:** Lun – Sáb · 6:00 a.m. – 12:00 p.m.
 
 ## 📄 Licencia
 
@@ -45,4 +45,4 @@ El código fuente es privado y propiedad de NODO SAC.
 
 ---
 
-**Desarrollado con ❤️ para NODO Studio — Perú**
+**Desarrollado para NODO Studio — Perú**
