@@ -160,9 +160,9 @@ Configurada en `src/data/siteConfig.js`:
 
 ## 📸 Screenshots
 
-![Pantalla 1](readme1.png)
-![Pantalla 2](readme2.png)
-![Pantalla 3](readme3.png)
+![Pantalla 1](imagenes/nodo-lab-studio/readme1.png)
+![Pantalla 2](imagenes/nodo-lab-studio/readme2.png)
+![Pantalla 3](imagenes/nodo-lab-studio/readme3.png)
 
 ## 📄 Licencia
 
