@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="icon.png" width="112" alt="Gamoverland" />
+<img src="imagenes\gamoverland\icon.png" width="112" alt="Gamoverland" />
 
 # Gamoverland
 
@@ -15,7 +15,7 @@
 
 </div>
 
-![Gamoverland](screenshot.png)
+![Gamoverland](imagenes\gamoverland\screenshot.png)
 
 ## ¿Qué es Gamoverland?
 
