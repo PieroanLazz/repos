@@ -1,7 +1,7 @@
 # El Fogón de Piura — Sistema Web de Restaurante (v3.1)
 
 <p align="center">
-  <img src="imagenes\sistema-restaurante-El-fogon-de-PIURA\logo-el-fogon.jpg" alt="Logo El Fogón de Piura" width="260"/>
+  <img src="imagenes/sistema-restaurante-El-fogon-de-PIURA/logo-el-fogon.jpg" alt="Logo El Fogón de Piura" width="260"/>
 </p>
 
 Sistema web para restaurante: carta digital, pedidos en línea, mesas, caja, cocina (KDS), cupones, comprobantes PDF, reservas y reportes.
@@ -10,10 +10,10 @@ Sistema web para restaurante: carta digital, pedidos en línea, mesas, caja, coc
 
 ## 📸 Screenshots
 
-![Pantalla 1](imagenes\sistema-restaurante-El-fogon-de-PIURA\Captura de pantalla (162).png)
-![Pantalla 2](imagenes/sistema-restaurante-El-fogon-de-PIURA/Captura de pantalla (164).png)
-![Pantalla 3](imagenes\sistema-restaurante-El-fogon-de-PIURA\Captura de pantalla (164).png)
-![Pantalla 4](imagenes\sistema-restaurante-El-fogon-de-PIURA\Captura de pantalla (165).png)
+![Pantalla 1](imagenes/sistema-restaurante-El-fogon-de-PIURA/Captura%20de%20pantalla%20%28162%29.png)
+![Pantalla 2](imagenes/sistema-restaurante-El-fogon-de-PIURA/Captura%20de%20pantalla%20%28163%29.png)
+![Pantalla 3](imagenes/sistema-restaurante-El-fogon-de-PIURA/Captura%20de%20pantalla%20%28164%29.png)
+![Pantalla 4](imagenes/sistema-restaurante-El-fogon-de-PIURA/Captura%20de%20pantalla%20%28165%29.png)
 
 ---
 
