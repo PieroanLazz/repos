@@ -1,20 +1,19 @@
 # El Fogón de Piura — Sistema Web de Restaurante (v3.1)
 
 <p align="center">
-  <img src="docs/logo-el-fogon.jpg" alt="Logo El Fogón de Piura" width="260"/>
+  <img src="imagenes\sistema-restaurante-El-fogon-de-PIURA\logo-el-fogon.jpg" alt="Logo El Fogón de Piura" width="260"/>
 </p>
 
 Sistema web para restaurante: carta digital, pedidos en línea, mesas, caja, cocina (KDS), cupones, comprobantes PDF, reservas y reportes.
 
 ---
 
-## 🚀 Inicio rápido
+## 📸 Screenshots
 
-**Windows:** `iniciar.bat`  
-**PowerShell:** `.\mvnw.cmd spring-boot:run`  
-**Docker:** `docker compose up --build`
-
-App: **http://localhost:8080** (o 8091 si el 8080 está ocupado)
+![Pantalla 1](imagenes\sistema-restaurante-El-fogon-de-PIURA\Captura de pantalla (162).png)
+![Pantalla 2](imagenes/sistema-restaurante-El-fogon-de-PIURA/Captura de pantalla (164).png)
+![Pantalla 3](imagenes\sistema-restaurante-El-fogon-de-PIURA\Captura de pantalla (164).png)
+![Pantalla 4](imagenes\sistema-restaurante-El-fogon-de-PIURA\Captura de pantalla (165).png)
 
 ---
 
